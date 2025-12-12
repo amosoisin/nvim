@@ -1,0 +1,88 @@
+[[plugins]]
+repo = 'Shougo/ddc.vim'
+hook_add = '''
+	source ~/.config/nvim/plugin_conf/ddc.vim
+'''
+
+[[plugins]]
+repo = 'vim-denops/denops.vim'
+
+[[plugins]]
+repo = 'Shougo/ddc-ui-native'
+
+[[plugins]]
+repo = 'Shougo/ddc-around'
+depends = ['ddc.vim']
+
+[[plugins]]
+repo = 'Shougo/ddc-matcher_head'
+depends = ['ddc.vim']
+
+[[plugins]]
+repo = 'Shougo/ddc-sorter_rank'
+depends = ['ddc.vim']
+
+[[plugins]]
+repo = 'ippachi/ddc-yank'
+depends = ['ddc.vim']
+
+[[plugins]]
+repo = 'LumaKernel/ddc-file'
+depends = ['ddc.vim']
+
+[[plugins]]
+repo = 'neovim/nvim-lspconfig'
+
+[[plugins]]
+repo = 'Shougo/ddc-source-lsp'
+depends = ['ddc.vim', 'nvim-lspconfig']
+hook_add = '''
+	source ~/.config/nvim/plugin_conf/lsp.vim
+'''
+
+[[plugins]]
+repo = 'Shougo/ddu.vim'
+depends = ['denops.vim']
+hook_add = '''
+	source ~/.config/nvim/plugin_conf/ddu.vim
+'''
+
+[[plugins]]
+repo = 'Shougo/ddu-commands.vim.git'
+depends = ['ddu.vim']
+
+[[plugins]]
+repo = 'Shougo/ddu-ui-ff'
+depends = ['ddu.vim']
+
+[[plugins]]
+repo = 'Shougo/ddu-source-file_rec'
+depends = ['ddu.vim']
+
+[[plugins]]
+repo = 'Shougo/ddu-filter-matcher_substring'
+depends = ['ddu.vim']
+
+[[plugins]]
+repo = 'Shougo/ddu-kind-file'
+depends = ['ddu.vim']
+
+[[plugins]]
+repo = 'shun/ddu-source-rg'
+depends = ['ddu.vim']
+
+[[plugins]]
+repo = 'shun/ddu-source-buffer'
+depends = ['ddu.vim']
+
+[[plugins]]
+repo = 'Shougo/ddu-source-line'
+depends = ['ddu.vim', 'ddu-kind-file']
+
+[[plugins]]
+repo = 'Shougo/ddu-source-file_old'
+depends = ['ddu.vim']
+
+[[plugins]]
+repo = 'Shougo/ddu-source-register'
+depends = ['ddu.vim']

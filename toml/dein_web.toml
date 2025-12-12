@@ -1,0 +1,11 @@
+[[plugins]]
+repo = 'mattn/emmet-vim'
+on_ft = ['html', 'htmldjango']
+hook_add = '''
+    let g:user_emmet_leader_key='<c-t>'
+    let g:user_emmet_settings = {
+    \ 'variables' : {
+    \   'lang': 'ja'
+    \ }
+    \ }
+'''

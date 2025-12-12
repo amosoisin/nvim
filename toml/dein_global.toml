@@ -1,0 +1,133 @@
+# plugin manager
+[[plugins]]
+repo = 'Shougo/dein.vim'
+
+# colorscheme
+[[plugins]]
+repo = 'tomasr/molokai'
+
+[[plugins]]
+repo = 'nvim-treesitter/nvim-treesitter'
+
+[[plugins]]
+repo = 'gosukiwi/vim-atom-dark'
+
+[[plugins]]
+repo = 'w0ng/vim-hybrid'
+
+[[plugins]]
+repo = 'sjl/badwolf'
+
+[[plugins]]
+repo = 'rose-pine/neovim'
+
+[[plugins]]
+repo = 'navarasu/onedark.nvim'
+hook_add = '''
+	let g:onedark_config = {
+	    \ 'style': 'deep',
+	\}
+'''
+
+[[plugins]]
+repo = 'sainnhe/sonokai'
+hook_add = '''
+	let g:sonokai_style = 'andromeda'
+	let g:sonokai_better_performance = 1
+'''
+
+[[plugins]]
+repo = 'projekt0n/github-nvim-theme'
+
+[[plugins]]
+repo = 'Mofiqul/dracula.nvim'
+
+[[plugins]]
+repo = 'scottmckendry/cyberdream.nvim'
+
+# cheetsheet
+[[plugins]]
+repo = 'reireias/vim-cheatsheet'
+hook_add = '''
+    let g:cheatsheet#cheat_file = '$HOME/.config/nvim/cheetcheet.md'
+'''
+
+# Auto close 
+[[plugins]]
+repo = 'cohama/lexima.vim'
+
+
+# surround parentheses
+[[plugins]]
+repo = 'tpope/vim-surround'
+
+
+# Git Plugin
+[[plugins]]
+repo = 'tpope/vim-fugitive'
+
+[[plugins]]
+repo = 'airblade/vim-gitgutter'
+
+# [[plugins]]
+# repo = 'tveskag/nvim-blame-line'
+# hook_add = """
+# 	autocmd BufEnter * EnableBlameLine
+# 	let g:blameLineVirtualTextFormat = '/* %s */'
+# 	let g:blameLineGitFormat = '%an - %s'
+# 	let g:blameLineMessageWhenNotYetCommited = ''
+# """
+
+# preview replacement
+[[plugins]]
+repo = 'markonm/traces.vim'
+
+
+# function list
+[[plugins]]
+repo = 'szw/vim-tags'
+
+[[plugins]]
+repo = 'vim-scripts/taglist.vim'
+hook_add = """
+	set tags = tags
+	let g:Tlist_Ctags_Cmd = "/usr/bin/ctags"
+	let g:Tlist_Show_One_File = 1
+	let g:Tlist_Exit_OnlyWindow = 1
+	let g:Tlist_File_Fold_Auto_Close = 1
+	let g:Tlist_GainFocus_On_ToggleOpen = 1
+	let g:Tlist_Inc_Winwidth = 0
+	let g:Tlist_Display_Tag_Scope = 1
+	let g:Tlist_Use_Right_Window = 1
+	let g:Tlist_Process_File_Always = 1
+	nnoremap <C-s>a :TlistToggle<CR>
+"""
+
+
+# reuse yank registor
+[[plugins]]
+repo = 'LeafCage/yankround.vim'
+hook_add = """
+    nmap p <Plug>(yankround-p)
+    xmap p <Plug>(yankround-p)
+    nmap P <Plug>(yankround-P)
+    nmap gp <Plug>(yankround-gp)
+    xmap gp <Plug>(yankround-gp)
+    nmap gP <Plug>(yankround-gP)
+    nmap <C-p> <Plug>(yankround-prev)
+    nmap <C-n> <Plug>(yankround-next)
+"""
+
+# display mark
+[[plugins]]
+repo = 'kshenoy/vim-signature'
+
+# jump cursor
+[[plugins]]
+repo = 'skanehira/jumpcursor.vim'
+hook_add = """
+	nmap [j <Plug>(jumpcursor-jump)
+"""
+
+[[plugins]]
+repo = 'mtdl9/vim-log-highlighting'
